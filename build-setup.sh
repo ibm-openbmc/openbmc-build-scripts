@@ -244,6 +244,7 @@ elif [[ "${distro}" == ubuntu ]]; then
       diffstat \
       file \
       gawk \
+      gh \
       git \
       iputils-ping \
       libdata-dumper-simple-perl \
