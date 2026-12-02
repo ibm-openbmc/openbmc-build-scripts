@@ -245,6 +245,7 @@ elif [[ "${distro}" == ubuntu ]]; then
       diffstat \
       file \
       gawk \
+      gh \
       git \
       git-lfs \
       iputils-ping \
