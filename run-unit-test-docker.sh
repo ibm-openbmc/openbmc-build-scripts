@@ -92,9 +92,9 @@ if [ -n "${NEEDS_HOSTFW_SRC}" ]; then
         HOSTFW_SRC_DIR=$(mktemp -d)
         trap 'rm -rf "${HOSTFW_SRC_DIR}"' EXIT
         echo "Cloning hostfw-src into ${HOSTFW_SRC_DIR}"
-        git clone git@github.ibm.com:open-power/hostfw-src.git \
+        git clone https://github.ibm.com/open-power/hostfw-src.git \
             "${HOSTFW_SRC_DIR}" || \
-            { echo "ERROR: Failed to clone hostfw-src. Ensure SSH key is configured for github.ibm.com."; exit 1; }
+            { echo "ERROR: Failed to clone hostfw-src. Ensure HTTPS credentials are configured for github.ibm.com."; exit 1; }
         # Check out the requested BRANCH if it exists in hostfw-src, mirroring the
         # revision-selection logic the old package mechanism used: match $BRANCH,
         # fall back to the default branch (master/main) if not found.
