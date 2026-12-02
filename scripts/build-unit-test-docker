@@ -991,7 +991,9 @@ RUN apt-get update && apt-get dist-upgrade -yy && apt-get install -yy \
     valgrind \
     vim \
     wget \
-    xxd
+    xxd \
+    lldpd \
+    liblldpctl-dev
 
 # detect-secrets requires a newer PyYAML than the Debian-packaged python3-yaml,
 # which pip cannot uninstall (no RECORD file).  Install PyYAML alongside it.
