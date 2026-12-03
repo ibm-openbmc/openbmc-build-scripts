@@ -242,7 +242,7 @@ def check_call_cmd(*cmd, **kwargs):
 # Each entry maps from package name -> (url, default_branch).
 DOWNSTREAM_PKGS = {
     "openpower-libhei": (
-        "git@github.ibm.com:openbmc/openpower-libhei.git",
+        "https://github.ibm.com/openbmc/openpower-libhei.git",
         "main-pst",
     ),
 }
